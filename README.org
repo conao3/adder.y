@@ -1,10 +1,14 @@
-#+title: adder.y
 #+author: conao3
 
-[[https://github.com/conao3/adder.y][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/adder.y.png]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="adder.y: Simple adder built with Flex and Bison" width="880"></p>
 
-[[https://github.com/conao3/adder.y/blob/master/LICENSE][https://img.shields.io/github/license/conao3/adder.y.svg?style=flat-square]]
-[[https://github.com/conao3/adder.y/releases][https://img.shields.io/github/tag/conao3/adder.y.svg?style=flat-square]]
+#+html: <p align="center"><strong>Simple adder built with Flex and Bison</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/adder.y" alt="License"></a> <a href="https://github.com/conao3/adder.y/stargazers"><img src="https://img.shields.io/github/stars/conao3/adder.y?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#overview">Overview</a> | <a href="#getting-started">Getting Started</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+#+html: <h1>adder.y</h1>
 
 * Overview
 
